@@ -1,18 +1,18 @@
 class Kira < Formula
   desc "KeyReply Kira Platform CLI"
   homepage "https://github.com/keyreply/kira-cloudflare"
-  version "0.30.203"
+  version "0.30.204"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://github.com/keyreply/homebrew-tap/releases/download/v#{version}/kira-#{version}-darwin-arm64.tar.gz"
-      sha256 "0126e34c1c08e1994f346390c869cd1fbc54361bbf0136d27e6ea4cc5faf916b"
+      sha256 "856d5ad226cb256c4fb181042085d35600e4512e4dad80370fb29f1219edfd28"
     end
 
     on_intel do
       url "https://github.com/keyreply/homebrew-tap/releases/download/v#{version}/kira-#{version}-darwin-x64.tar.gz"
-      sha256 "a5ab9cada44c7b11de6174b4cfab43c7ddc5568af8cfae72d3add6399601f420"
+      sha256 "c279c6cd6e120673d7f66f90e9927ddbca23536e501a19df375714029b51e922"
     end
   end
 
